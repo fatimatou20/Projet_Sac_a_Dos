@@ -1,0 +1,97 @@
+dataset,n_objets,algorithm,run,seed,value,weight,capacity,utilization_pct,n_selected,valid,runtime_sec
+dataset_petit,30,Glouton,1,42,453,262,262,100.0,13,True,1.5e-05
+dataset_petit,30,Plus Proche Voisin,1,42,362,260,262,99.24,20,True,0.000118
+dataset_petit,30,Recherche Locale,1,42,431,262,262,100.0,16,True,0.000123
+dataset_petit,30,Recherche Locale,2,43,440,261,262,99.62,16,True,0.000119
+dataset_petit,30,Recherche Locale,3,44,403,262,262,100.0,18,True,7.8e-05
+dataset_petit,30,Recherche Locale,4,45,438,262,262,100.0,16,True,8.2e-05
+dataset_petit,30,Recherche Locale,5,46,396,261,262,99.62,19,True,8.3e-05
+dataset_petit,30,Recuit Simulé,1,42,447,260,262,99.24,14,True,0.010474
+dataset_petit,30,Recuit Simulé,2,43,447,262,262,100.0,14,True,0.009752
+dataset_petit,30,Recuit Simulé,3,44,444,261,262,99.62,15,True,0.009438
+dataset_petit,30,Recuit Simulé,4,45,447,260,262,99.24,14,True,0.009758
+dataset_petit,30,Recuit Simulé,5,46,453,262,262,100.0,13,True,0.010266
+dataset_petit,30,Recherche Tabou,1,42,440,262,262,100.0,13,True,0.000695
+dataset_petit,30,Recherche Tabou,2,43,443,262,262,100.0,14,True,0.000675
+dataset_petit,30,Recherche Tabou,3,44,432,260,262,99.24,15,True,0.000657
+dataset_petit,30,Recherche Tabou,4,45,441,262,262,100.0,13,True,0.00067
+dataset_petit,30,Recherche Tabou,5,46,434,261,262,99.62,14,True,0.000674
+dataset_petit,30,Algorithme Génétique,1,42,453,262,262,100.0,13,True,0.03692
+dataset_petit,30,Algorithme Génétique,2,43,453,262,262,100.0,13,True,0.045191
+dataset_petit,30,Algorithme Génétique,3,44,453,262,262,100.0,13,True,0.039897
+dataset_petit,30,Algorithme Génétique,4,45,453,262,262,100.0,13,True,0.042141
+dataset_petit,30,Algorithme Génétique,5,46,453,262,262,100.0,13,True,0.03781
+dataset_petit,30,Colonies de Fourmis,1,42,449,261,262,99.62,14,True,0.03036
+dataset_petit,30,Colonies de Fourmis,2,43,449,261,262,99.62,14,True,0.037636
+dataset_petit,30,Colonies de Fourmis,3,44,453,262,262,100.0,13,True,0.030977
+dataset_petit,30,Colonies de Fourmis,4,45,453,262,262,100.0,13,True,0.028565
+dataset_petit,30,Colonies de Fourmis,5,46,453,262,262,100.0,13,True,0.026123
+dataset_petit,30,Essaim de Particules,1,42,453,262,262,100.0,13,True,0.024924
+dataset_petit,30,Essaim de Particules,2,43,453,262,262,100.0,13,True,0.023492
+dataset_petit,30,Essaim de Particules,3,44,453,262,262,100.0,13,True,0.024238
+dataset_petit,30,Essaim de Particules,4,45,453,262,262,100.0,13,True,0.024273
+dataset_petit,30,Essaim de Particules,5,46,453,262,262,100.0,13,True,0.024198
+dataset_moyen,100,Glouton,1,42,2395,1353,1353,100.0,54,True,3e-05
+dataset_moyen,100,Plus Proche Voisin,1,42,2108,1353,1353,100.0,51,True,0.000732
+dataset_moyen,100,Recherche Locale,1,42,2382,1353,1353,100.0,55,True,0.002521
+dataset_moyen,100,Recherche Locale,2,43,2364,1353,1353,100.0,53,True,0.002122
+dataset_moyen,100,Recherche Locale,3,44,2381,1353,1353,100.0,53,True,0.002307
+dataset_moyen,100,Recherche Locale,4,45,2363,1353,1353,100.0,53,True,0.001881
+dataset_moyen,100,Recherche Locale,5,46,2375,1353,1353,100.0,50,True,0.00211
+dataset_moyen,100,Recuit Simulé,1,42,2354,1352,1353,99.93,56,True,0.016038
+dataset_moyen,100,Recuit Simulé,2,43,2369,1349,1353,99.7,50,True,0.02004
+dataset_moyen,100,Recuit Simulé,3,44,2357,1351,1353,99.85,52,True,0.017999
+dataset_moyen,100,Recuit Simulé,4,45,2365,1352,1353,99.93,55,True,0.017078
+dataset_moyen,100,Recuit Simulé,5,46,2355,1353,1353,100.0,53,True,0.01925
+dataset_moyen,100,Recherche Tabou,1,42,2163,1352,1353,99.93,53,True,0.003599
+dataset_moyen,100,Recherche Tabou,2,43,2155,1352,1353,99.93,52,True,0.003575
+dataset_moyen,100,Recherche Tabou,3,44,2206,1353,1353,100.0,52,True,0.003488
+dataset_moyen,100,Recherche Tabou,4,45,2193,1353,1353,100.0,53,True,0.003408
+dataset_moyen,100,Recherche Tabou,5,46,2168,1353,1353,100.0,51,True,0.003351
+dataset_moyen,100,Algorithme Génétique,1,42,2394,1353,1353,100.0,53,True,0.079479
+dataset_moyen,100,Algorithme Génétique,2,43,2387,1351,1353,99.85,52,True,0.078478
+dataset_moyen,100,Algorithme Génétique,3,44,2385,1353,1353,100.0,52,True,0.07558
+dataset_moyen,100,Algorithme Génétique,4,45,2381,1349,1353,99.7,51,True,0.087369
+dataset_moyen,100,Algorithme Génétique,5,46,2390,1351,1353,99.85,53,True,0.079687
+dataset_moyen,100,Colonies de Fourmis,1,42,2383,1352,1353,99.93,53,True,0.257763
+dataset_moyen,100,Colonies de Fourmis,2,43,2395,1353,1353,100.0,54,True,0.222685
+dataset_moyen,100,Colonies de Fourmis,3,44,2391,1353,1353,100.0,55,True,0.226416
+dataset_moyen,100,Colonies de Fourmis,4,45,2387,1353,1353,100.0,54,True,0.226737
+dataset_moyen,100,Colonies de Fourmis,5,46,2390,1351,1353,99.85,53,True,0.220847
+dataset_moyen,100,Essaim de Particules,1,42,2307,1342,1353,99.19,51,True,0.07462
+dataset_moyen,100,Essaim de Particules,2,43,2300,1338,1353,98.89,48,True,0.078233
+dataset_moyen,100,Essaim de Particules,3,44,2283,1350,1353,99.78,48,True,0.073783
+dataset_moyen,100,Essaim de Particules,4,45,2314,1351,1353,99.85,50,True,0.07288
+dataset_moyen,100,Essaim de Particules,5,46,2343,1351,1353,99.85,51,True,0.080109
+dataset_grand,500,Glouton,1,42,12366,6956,6956,100.0,245,True,0.000165
+dataset_grand,500,Plus Proche Voisin,1,42,10821,6956,6956,100.0,330,True,0.020293
+dataset_grand,500,Recherche Locale,1,42,12330,6956,6956,100.0,252,True,0.274222
+dataset_grand,500,Recherche Locale,2,43,12302,6956,6956,100.0,250,True,0.24397
+dataset_grand,500,Recherche Locale,3,44,12328,6956,6956,100.0,246,True,0.285293
+dataset_grand,500,Recherche Locale,4,45,12321,6956,6956,100.0,243,True,0.283818
+dataset_grand,500,Recherche Locale,5,46,12317,6956,6956,100.0,250,True,0.239243
+dataset_grand,500,Recuit Simulé,1,42,11930,6953,6956,99.96,263,True,0.060281
+dataset_grand,500,Recuit Simulé,2,43,11924,6956,6956,100.0,256,True,0.062394
+dataset_grand,500,Recuit Simulé,3,44,11866,6954,6956,99.97,252,True,0.064963
+dataset_grand,500,Recuit Simulé,4,45,11922,6956,6956,100.0,260,True,0.064024
+dataset_grand,500,Recuit Simulé,5,46,11952,6956,6956,100.0,262,True,0.061422
+dataset_grand,500,Recherche Tabou,1,42,11034,6955,6956,99.99,249,True,0.003813
+dataset_grand,500,Recherche Tabou,2,43,11155,6956,6956,100.0,243,True,0.003665
+dataset_grand,500,Recherche Tabou,3,44,11036,6956,6956,100.0,238,True,0.003639
+dataset_grand,500,Recherche Tabou,4,45,11043,6955,6956,99.99,237,True,0.003642
+dataset_grand,500,Recherche Tabou,5,46,11063,6956,6956,100.0,252,True,0.003652
+dataset_grand,500,Algorithme Génétique,1,42,12003,6949,6956,99.9,233,True,0.286583
+dataset_grand,500,Algorithme Génétique,2,43,11949,6956,6956,100.0,234,True,0.296206
+dataset_grand,500,Algorithme Génétique,3,44,11896,6941,6956,99.78,229,True,0.288728
+dataset_grand,500,Algorithme Génétique,4,45,11914,6954,6956,99.97,230,True,0.282847
+dataset_grand,500,Algorithme Génétique,5,46,11941,6955,6956,99.99,236,True,0.305201
+dataset_grand,500,Colonies de Fourmis,1,42,12175,6954,6956,99.97,249,True,4.559356
+dataset_grand,500,Colonies de Fourmis,2,43,12189,6956,6956,100.0,250,True,4.640594
+dataset_grand,500,Colonies de Fourmis,3,44,12215,6953,6956,99.96,249,True,4.620928
+dataset_grand,500,Colonies de Fourmis,4,45,12183,6956,6956,100.0,254,True,4.550009
+dataset_grand,500,Colonies de Fourmis,5,46,12184,6953,6956,99.96,251,True,4.616227
+dataset_grand,500,Essaim de Particules,1,42,11392,6950,6956,99.91,227,True,0.366542
+dataset_grand,500,Essaim de Particules,2,43,11352,6939,6956,99.76,232,True,0.367295
+dataset_grand,500,Essaim de Particules,3,44,11368,6931,6956,99.64,228,True,0.386507
+dataset_grand,500,Essaim de Particules,4,45,11340,6955,6956,99.99,230,True,0.399279
+dataset_grand,500,Essaim de Particules,5,46,11495,6946,6956,99.86,228,True,0.378286

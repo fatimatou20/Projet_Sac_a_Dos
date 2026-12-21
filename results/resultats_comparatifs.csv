@@ -1,0 +1,28 @@
+dataset,n_objets,algorithm,type,n_runs,best_value,mean_value,std_value,mean_runtime_sec,weight,capacity,utilization_pct,n_selected,gap_pct,all_valid
+dataset_petit,30,Programmation Dynamique (Ref),Exacte (Référence),1,453,453.0,0.0,0.000422,262,262,100.0,13,0.0,True
+dataset_petit,30,Glouton,Heuristique,1,453,453,0.0,1.5e-05,262,262,100.0,13,0.0,True
+dataset_petit,30,Plus Proche Voisin,Heuristique,1,362,362,0.0,0.000118,260,262,99.24,20,20.09,True
+dataset_petit,30,Recherche Locale,Métaheuristique / Locale,5,440,421.6,20.6,9.7e-05,261,262,99.62,16,2.87,True
+dataset_petit,30,Recuit Simulé,Métaheuristique / Locale,5,453,447.6,3.29,0.009937,262,262,100.0,13,0.0,True
+dataset_petit,30,Recherche Tabou,Métaheuristique / Locale,5,443,438,4.74,0.000674,262,262,100.0,14,2.21,True
+dataset_petit,30,Algorithme Génétique,Métaheuristique / Locale,5,453,453,0.0,0.040392,262,262,100.0,13,0.0,True
+dataset_petit,30,Colonies de Fourmis,Métaheuristique / Locale,5,453,451.4,2.19,0.030732,262,262,100.0,13,0.0,True
+dataset_petit,30,Essaim de Particules,Métaheuristique / Locale,5,453,453,0.0,0.024225,262,262,100.0,13,0.0,True
+dataset_moyen,100,Programmation Dynamique (Ref),Exacte (Référence),1,2395,2395.0,0.0,0.009189,1353,1353,100.0,53,0.0,True
+dataset_moyen,100,Glouton,Heuristique,1,2395,2395,0.0,3e-05,1353,1353,100.0,54,0.0,True
+dataset_moyen,100,Plus Proche Voisin,Heuristique,1,2108,2108,0.0,0.000732,1353,1353,100.0,51,11.98,True
+dataset_moyen,100,Recherche Locale,Métaheuristique / Locale,5,2382,2373,9.08,0.002188,1353,1353,100.0,55,0.54,True
+dataset_moyen,100,Recuit Simulé,Métaheuristique / Locale,5,2369,2360,6.63,0.018081,1349,1353,99.7,50,1.09,True
+dataset_moyen,100,Recherche Tabou,Métaheuristique / Locale,5,2206,2177,21.55,0.003484,1353,1353,100.0,52,7.89,True
+dataset_moyen,100,Algorithme Génétique,Métaheuristique / Locale,5,2394,2387.4,4.93,0.080119,1353,1353,100.0,53,0.04,True
+dataset_moyen,100,Colonies de Fourmis,Métaheuristique / Locale,5,2395,2389.2,4.49,0.23089,1353,1353,100.0,54,0.0,True
+dataset_moyen,100,Essaim de Particules,Métaheuristique / Locale,5,2343,2309.4,22.03,0.075925,1351,1353,99.85,51,2.17,True
+dataset_grand,500,Programmation Dynamique (Ref),Exacte (Référence),1,12366,12366.0,0.0,0.164025,-1,6956,,-1,0.0,True
+dataset_grand,500,Glouton,Heuristique,1,12366,12366,0.0,0.000165,6956,6956,100.0,245,0.0,True
+dataset_grand,500,Plus Proche Voisin,Heuristique,1,10821,10821,0.0,0.020293,6956,6956,100.0,330,12.49,True
+dataset_grand,500,Recherche Locale,Métaheuristique / Locale,5,12330,12319.6,11.15,0.265309,6956,6956,100.0,252,0.29,True
+dataset_grand,500,Recuit Simulé,Métaheuristique / Locale,5,11952,11918.8,31.83,0.062617,6956,6956,100.0,262,3.35,True
+dataset_grand,500,Recherche Tabou,Métaheuristique / Locale,5,11155,11066.2,50.95,0.003682,6956,6956,100.0,243,9.79,True
+dataset_grand,500,Algorithme Génétique,Métaheuristique / Locale,5,12003,11940.6,40.81,0.291913,6949,6956,99.9,233,2.94,True
+dataset_grand,500,Colonies de Fourmis,Métaheuristique / Locale,5,12215,12189.2,15.27,4.597423,6953,6956,99.96,249,1.22,True
+dataset_grand,500,Essaim de Particules,Métaheuristique / Locale,5,11495,11389.4,62.16,0.379582,6946,6956,99.86,228,7.04,True

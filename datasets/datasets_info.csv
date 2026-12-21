@@ -1,0 +1,4 @@
+dataset,filename,n_objets,capacite,poids_total,valeur_totale,ratio_capacite,seed,type_donnees
+dataset_petit,dataset_petit.csv,30,262,525,752,0.5,42,Synthetique (faiblement correle)
+dataset_moyen,dataset_moyen.csv,100,1353,2706,4058,0.5,123,Synthetique (faiblement correle)
+dataset_grand,dataset_grand.csv,500,6956,13912,20851,0.5,456,Synthetique (faiblement correle)

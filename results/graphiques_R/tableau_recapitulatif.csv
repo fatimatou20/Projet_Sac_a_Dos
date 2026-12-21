@@ -1,0 +1,9 @@
+"algorithm","type","gap_moyen_pct","qualite_moyenne_pct","temps_moyen_sec","utilisation_moy_pct"
+"Glouton","Heuristique",0,100,7e-05,100
+"Colonies de Fourmis","Métaheuristique / Locale",0.41,99.59,1.61968,99.99
+"Algorithme Génétique","Métaheuristique / Locale",0.99,99.01,0.13747,99.97
+"Recherche Locale","Métaheuristique / Locale",1.23,98.77,0.0892,99.87
+"Recuit Simulé","Métaheuristique / Locale",1.48,98.52,0.03021,99.9
+"Essaim de Particules","Métaheuristique / Locale",3.07,96.93,0.15991,99.9
+"Recherche Tabou","Métaheuristique / Locale",6.63,93.37,0.00261,100
+"Plus Proche Voisin","Heuristique",14.85,85.15,0.00705,99.75

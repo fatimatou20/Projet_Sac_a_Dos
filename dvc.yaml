@@ -1,0 +1,20 @@
+stages:
+  generate_datasets:
+    cmd: python python/generate_datasets.py
+    deps:
+      - python/generate_datasets.py
+    outs:
+      - datasets/dataset_petit.csv
+      - datasets/dataset_moyen.csv
+      - datasets/dataset_grand.csv
+
+  run_experiments:
+    cmd: python python/run_experiments.py
+    deps:
+      - python/algorithms.py
+      - python/run_experiments.py
+      - datasets/dataset_petit.csv
+      - datasets/dataset_moyen.csv
+      - datasets/dataset_grand.csv
+    outs:
+      - results/resultats_comparatifs.csv

@@ -1,0 +1,7 @@
+.git
+.github
+.RData
+.Rhistory
+__pycache__
+*.docx
+*.pdf

@@ -37,3 +37,10 @@ jobs:
         with:
           name: resultats-comparatifs-csv
           path: results/resultats_comparatifs.csv
+      - name: Deployer automatiquement sur Hugging Face Spaces
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          git config --global user.name "github-actions"
+          git config --global user.email "actions@github.com"
+          git push --force https://fatmt:${HF_TOKEN}@huggingface.co/spaces/fatmt/Projet_Sac_a_Dos main

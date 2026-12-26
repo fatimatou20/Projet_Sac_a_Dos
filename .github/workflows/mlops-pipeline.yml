@@ -45,6 +45,14 @@ jobs:
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "actions@github.com"
+          mkdir -p /tmp/hf_deploy
+          rsync -av --exclude='.git' --exclude='.github' --exclude='*.png' --exclude='*.jpg' --exclude='*.pdf' --exclude='.RData' --exclude='.Rhistory' ./ /tmp/hf_deploy/
+          cd /tmp/hf_deploy
+          printf '%s\n' '---' 'title: Projet Sac a Dos' 'emoji: 📊' 'colorFrom: blue' 'colorTo: green' 'sdk: docker' 'app_port: 7860' 'pinned: false' '---' '' '# Etude comparative - Sac a dos 0/1' 'Application R Shiny et Python deployee automatiquement depuis GitHub Actions.' > README.md
+          git init
+          git checkout -b main
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add .
+          git commit -m "Auto-deploy from GitHub Actions"
           git push --force https://fatmt:${HF_TOKEN}@huggingface.co/spaces/fatmt/Projet_Sac_a_Dos main
